@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\EDP\Struct\Struct\bin\Debug\net10.0\Struct.exe
+C:\Users\User\Desktop\EDP\Struct\Struct\bin\Debug\net10.0\Struct.deps.json
+C:\Users\User\Desktop\EDP\Struct\Struct\bin\Debug\net10.0\Struct.runtimeconfig.json
+C:\Users\User\Desktop\EDP\Struct\Struct\bin\Debug\net10.0\Struct.dll
+C:\Users\User\Desktop\EDP\Struct\Struct\bin\Debug\net10.0\Struct.pdb
+C:\Users\User\Desktop\EDP\Struct\Struct\obj\Debug\net10.0\Struct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\EDP\Struct\Struct\obj\Debug\net10.0\Struct.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\EDP\Struct\Struct\obj\Debug\net10.0\Struct.AssemblyInfo.cs
+C:\Users\User\Desktop\EDP\Struct\Struct\obj\Debug\net10.0\Struct.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\EDP\Struct\Struct\obj\Debug\net10.0\Struct.dll
+C:\Users\User\Desktop\EDP\Struct\Struct\obj\Debug\net10.0\refint\Struct.dll
+C:\Users\User\Desktop\EDP\Struct\Struct\obj\Debug\net10.0\Struct.pdb
+C:\Users\User\Desktop\EDP\Struct\Struct\obj\Debug\net10.0\Struct.genruntimeconfig.cache
+C:\Users\User\Desktop\EDP\Struct\Struct\obj\Debug\net10.0\ref\Struct.dll
